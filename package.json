@@ -1,0 +1,22 @@
+{
+  "name": "vue-and-mapbox-gl-js",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --open",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "mapbox-gl": "^3.17.0",
+    "vue": "^3.5.25"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.3",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.7",
+    "vite-plugin-vue-devtools": "^7.7.2",
+    "vue-tsc": "^3.2.5"
+  }
+}
